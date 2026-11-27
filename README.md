@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Frederico</h1>
+  <h1>Frederico Madabula</h1>
   <p><strong>Software & Web Systems Developer • Data Analytics & Business Intelligence</strong></p>
   <p>Estudante de Ciência da Computação focado em arquiteturas Backend, Sistemas Web e Inteligência de Negócios.</p>
 </div>
